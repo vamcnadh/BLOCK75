@@ -134,7 +134,7 @@ R3TR - TYPE - PFRP1	LIMU - TYPD - PFRP1
 
   R3TR - INTF - IF_HRPAYFR_PY_INST_AMENAGEMENT	R3TR - INTF - IF_HRPAYFR_PY_INST_AMENAGEMENT
 
-    PERFORM update_01. " DTED P06_AMENAGEMENT_END_INDICATOR ( FR , source: L4H )
+ PERFORM update_01. " DTED P06_AMENAGEMENT_END_INDICATOR ( FR , source: L4H )
   PERFORM update_02. " DOCU DEP06_AMENAGEMENT_END_INDICATOR ( FR , source: L4H )
   PERFORM update_03. " DTED P06_ANCIEN_SIRET ( FR , source: L4H )
   PERFORM update_04. " DOCU DEP06_ANCIEN_SIRET ( FR , source: L4H )
@@ -311,13 +311,24 @@ R3TR - PROG - RPCINIF0	LIMU - REPS - RPCINIF0
 R3TR - TYPE - PFRD5	LIMU - TYPD - PFRD5	
 R3TR - TYPE - PFRP1	LIMU - TYPD - PFRP1
 
-  PERFORM update_01. " FUGR HRPAYFR_VIEW_1 ( FR , source: HRM )
-  PERFORM update_02. " TOBJ V_T5F30_DSNV ( FR , source: HRM )
-  PERFORM update_03. " TABU T52BW ( DE , source: HRM )
-  PERFORM update_04. " TABU T5FDSNCLASS ( FR , source: HRM )
-  PERFORM update_05. " TABU T5FDSNSECTN ( FR , source: HRM )
-  PERFORM update_06. " TABU T5FPYCLASS ( FR , source: HRM )
-  PERFORM update_07. " TABU TDDAT ( DE , source: HRM )
-  PERFORM update_08. " TABU TVDIR ( DE , source: HRM )
-  PERFORM update_09. " LOIE FUNC_FTTAMAAAAAAAAAAAAAAA___0VVV ( FR , source: HRM )
+  PERFORM update_01. " FUGR HRPAYFR_VIEW_1 ( FR , source: L4H )
+  PERFORM update_02. " FUGR 31FR ( FR , source: L4H )
+  PERFORM update_03. " REPT SAPL31FR ( FR , source: L4H )
+  PERFORM update_04. " MESS HRPAYFR_PY150 ( FR , source: L4H )
+  PERFORM update_05. " DOCU NAHRPAYFR_PY150 ( FR , source: L4H )
+  PERFORM update_06. " MESS HRPAYFR_PY151 ( FR , source: L4H )
+  PERFORM update_07. " DOCU NAHRPAYFR_PY151 ( FR , source: L4H )
+  PERFORM update_08. " MESS HRPAYFR_PY152 ( FR , source: L4H )
+  PERFORM update_09. " DOCU NAHRPAYFR_PY152 ( FR , source: L4H )
+  PERFORM update_10. " MESS HRPAYFR_PY153 ( FR , source: L4H )
+  PERFORM update_11. " DOCU NAHRPAYFR_PY153 ( FR , source: L4H )
+  PERFORM update_12. " TOBJ V_T5F30_DSNV ( FR , source: L4H )
+  PERFORM update_13. " TABU HRDCT_D_TABLES ( EN , source: L4H )
+  PERFORM update_14. " TABU T52BW ( DE , source: L4H )
+  PERFORM update_15. " TABU T5FDSNCLASS ( FR , source: L4H )
+  PERFORM update_16. " TABU T5FDSNSECTN ( FR , source: L4H )
+  PERFORM update_17. " TABU T5FPYCLASS ( FR , source: L4H )
+  PERFORM update_18. " TABU TDDAT ( DE , source: L4H )
+  PERFORM update_19. " TABU TVDIR ( DE , source: L4H )
+  PERFORM update_20. " LOIE FUNC_FTTAMAAAAAAAAAAAAAAA___0VVV ( FR , source: L4H )
   
