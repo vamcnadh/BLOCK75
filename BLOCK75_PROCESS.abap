@@ -44,6 +44,7 @@ SAP Note 3807907 (POST): DSN: Post-implementation Steps for SAP Note 3807906
 Solution Summary: Post-implementation steps for French work time arrangements in RPLDSNF0.
 Must be applied after SAP Note 3807906 using SNOTE, involving executing UDO report NOTE_3807907 in test mode first, then UPDATE & ACTIVATE mode.
 
+
 Fourth Note: SADV Event Trigger
 SAP Note 3839505: DSN: P27V01 Blocks 75 Expected for SADV Event Trigger 04
 Solution Summary: Documents new requirement for DSN P27V01 to generate blocks 75 for SADV declarations with event trigger 04 (collective insurance contract parameter changes).
