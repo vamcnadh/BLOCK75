@@ -1,50 +1,25 @@
+France DSN block 75 (S21.G00.75) refers to a new block in the French payroll declaration (Déclaration Sociale Nominative - DSN) introduced in version P27V01. It addresses the reporting of working time arrangements ("Aménagement du temps de travail"), which modifies the characteristics and working conditions of employment contracts temporarily. This block reports the start and end events of such arrangements without contract suspension.
+
+After implementing related SAP Notes, the payroll function FTTAM is delivered to fill this block. The system provides fields like TTCMO (Reason for arranging working time) and an end indicator for the arrangement. You need to configure administrative actions and assign reason codes in specific table views (e.g. V_T5F30_DSN) to handle the start and end of these working time arrangements properly.
+
+The block 75 is part of technical corrections and updates included in SAP HR payroll for France DSN reporting, ensuring compliance with local payroll reporting requirements.
+France DSN block 75 (S21.G00.75) refers to a new block in the French payroll declaration (Déclaration Sociale Nominative - DSN) introduced in version P27V01. It addresses the reporting of working time arrangements ("Aménagement du temps de travail"), which modifies the characteristics and working conditions of employment contracts temporarily. This block reports the start and end events of such arrangements without contract suspension.
+
+After implementing related SAP Notes, the payroll function FTTAM is delivered to fill this block. The system provides fields like TTCMO (Reason for arranging working time) and an end indicator for the arrangement. You need to configure administrative actions and assign reason codes in specific table views (e.g. V_T5F30_DSN) to handle the start and end of these working time arrangements properly.
+
+The block 75 is part of technical corrections and updates included in SAP HR payroll for France DSN reporting, ensuring compliance with local payroll reporting requirements.
 
 
-------------------------------------------------------------------------
-|Manual Pre-Implement.                                                 |
-------------------------------------------------------------------------
-|VALID FOR                                                             |
-|Software Component   S4HCMCFR                                         |
-| Release 100          SAPK-10046INS4HCMCFR - SAPK-10051INS4HCMCFR     |
-| Release 101          SAPK-10133INS4HCMCFR - SAPK-10138INS4HCMCFR     |
-| Release 102          SAPK-10207INS4HCMCFR - SAPK-10212INS4HCMCFR     |
-|Software Component   SAP_HRCFR                                        |
-| Release 604          SAPK-604M9INSAPHRCFR - SAPK-604N4INSAPHRCFR     |
-| Release 608          SAPK-608F7INSAPHRCFR - SAPK-608G2INSAPHRCFR     |
-------------------------------------------------------------------------
 PRE - 3745648 & Install SAP Note 3745647 & POST - 3778872
 
 PRE -  3807450 & Install SAP Note 3807324
 
 PRE -  3807905 & MAIN - 3807906 & POST - 3807905
-------------------------------------------------------------------------
-|Manual Post-Implement.                                                |
-------------------------------------------------------------------------
-|VALID FOR                                                             |
-|Software Component   S4HCMCFR                                         |
-| Release 100          SAPK-10046INS4HCMCFR - SAPK-10051INS4HCMCFR     |
-| Release 101          SAPK-10133INS4HCMCFR - SAPK-10138INS4HCMCFR     |
-| Release 102          SAPK-10207INS4HCMCFR - SAPK-10212INS4HCMCFR     |
-|Software Component   SAP_HRCFR                                        |
-| Release 604          SAPK-604M9INSAPHRCFR - SAPK-604N4INSAPHRCFR     |
-| Release 608          SAPK-608F7INSAPHRCFR - SAPK-608G2INSAPHRCFR     |
-------------------------------------------------------------------------
 
-Install SAP Note 3807907
+3839505 - DSN: P27V01 Blocks 75 Expected for SADV Event Trigger 04
 
 
-------------------------------------------------------------------------
-|Manual Post-Implement.                                                |
-------------------------------------------------------------------------
-|VALID FOR                                                             |
-|Software Component   S4HCMCFR                                         |
-| Release 100          SAPK-10046INS4HCMCFR - SAPK-10051INS4HCMCFR     |
-| Release 101          SAPK-10133INS4HCMCFR - SAPK-10138INS4HCMCFR     |
-| Release 102          SAPK-10207INS4HCMCFR - SAPK-10212INS4HCMCFR     |
-|Software Component   SAP_HRCFR                                        |
-| Release 604          SAPK-604M9INSAPHRCFR - SAPK-604N4INSAPHRCFR     |
-| Release 608          SAPK-608F7INSAPHRCFR - SAPK-608G2INSAPHRCFR     |
-------------------------------------------------------------------------
+
 
 Steps to create payroll function FTTAM
 
