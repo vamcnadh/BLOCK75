@@ -26,7 +26,6 @@ SAP Note 3807450 (PRE): DSN: Prerequisite objects for SAP Note 3807324
 Solution Summary: Provides correction instructions for RPLDSNF0 Block 75 work time arrangement.
 Must be implemented via SNOTE before the main note, involving test simulation and object activation.
 
-
 SAP Note 3807324 (MAIN): DSN: Preliminary Delivery of Blocks 75
 Solution Summary: Delivers preliminary Block 75 corrections for French work time management (RPLDSNF0), expected from version P27V01.
 Provides technical corrections but doesn't enable Block 75 generation on its own.
@@ -36,7 +35,6 @@ Third Set: Payroll Function FTTAM and Block S21.G00.75
 SAP Note 3807905 (PRE & POST): DSN: Prerequisite objects for SAP Note 3807906
 Solution Summary: Correction instructions for French payroll across releases 604/608.
 Requires executing UDO report and includes manual post-implementation steps for ECC 6.04 structure modifications.
-
 
 SAP Note 3807906 (MAIN): DSN P27V01: Delivery of Payroll Function FTTAM and New Block S21.G00.75
 Solution Summary: Implements French working time arrangements handling through payroll function FTTAM and block S21.G00.75.
