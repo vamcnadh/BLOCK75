@@ -13,11 +13,9 @@ First Set: Employee Transfer with Contract Continuation
 SAP Note 3745648 (PRE): DDIC Objects for SAP Note 3745647
 Solution Summary: Prerequisite changes providing ABAP dictionary objects, packages, and table content that must be applied before the main note.
 
-
 SAP Note 3745647 (MAIN): Payroll and DSN: Report Employee Transfer with Contract Continuation, New Personnel Number, and SIREN Change
 Solution Summary: Handles employee transfers between establishments with different SIREN numbers while maintaining employment contracts.
 Enables new personnel number assignment while retaining contract details through Infotype 0217 configuration and DSN Block 41 reporting.
-
 
 SAP Note 3778872 (POST): DSN: Post-implementation steps for SAP Note 3745647
 Solution Summary: Provides mandatory post-implementation steps for SAP Note 3745647, addressing manual activities and new requirements.
