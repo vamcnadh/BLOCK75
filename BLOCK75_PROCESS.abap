@@ -2,7 +2,6 @@ France DSN block 75 (S21.G00.75) refers to a new block in the French payroll dec
 It addresses the reporting of working time arrangements ("Aménagement du temps de travail"),
 which modifies the characteristics and working conditions of employment contracts temporarily.
 This block reports the start and end events of such arrangements without contract suspension.
-
 After implementing related SAP Notes, the payroll function FTTAM is delivered to fill this block.
 The system provides fields like TTCMO (Reason for arranging working time) and an end indicator for the arrangement.
 You need to configure administrative actions and assign reason codes in specific table views (e.g. V_T5F30_DSN) to handle the start and end of these working time arrangements properly.
