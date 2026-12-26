@@ -16,7 +16,7 @@ Solution Summary: Handles employee transfers between establishments with differe
 
 SAP Note 3778872 (POST): DSN: Post-implementation steps for SAP Note 3745647
 Solution Summary: Provides mandatory post-implementation steps for SAP Note 3745647, addressing manual activities and new requirements.
-V
+
 
 Second Set: Block 75 Work Time Arrangement
 SAP Note 3807450 (PRE): DSN: Prerequisite objects for SAP Note 3807324
