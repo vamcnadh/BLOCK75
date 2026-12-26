@@ -40,6 +40,9 @@ SAP Note 3807906 (MAIN): DSN P27V01: Delivery of Payroll Function FTTAM and New 
 Solution Summary: Implements French working time arrangements handling through payroll function FTTAM and block S21.G00.75.
 Requires configuration of administrative actions in T529A and reason codes in V_T5F30_DSN, plus manual creation of FTTAM function in PE04.
 
+SAP Note 3807907 (POST): DSN: Post-implementation Steps for SAP Note 3807906
+Solution Summary: Post-implementation steps for French work time arrangements in RPLDSNF0.
+Must be applied after SAP Note 3807906 using SNOTE, involving executing UDO report NOTE_3807907 in test mode first, then UPDATE & ACTIVATE mode.
 
 Fourth Note: SADV Event Trigger
 SAP Note 3839505: DSN: P27V01 Blocks 75 Expected for SADV Event Trigger 04
